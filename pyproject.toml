@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "app"
+version = "0.1.0"
+description = "A Python CLI app."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Your Name", email = "your.name@email.com"}]
+dependencies = [
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black",
+    "isort",
+]
+
+[project.urls]
+repository = "https://github.com/username/app"
+
+[project.scripts]
+initium_utils = "app.main:cli"
+
+[tool.setuptools]
+packages = ["app"]
