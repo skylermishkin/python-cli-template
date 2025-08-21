@@ -24,7 +24,7 @@ dev = [
 repository = "https://github.com/username/app"
 
 [project.scripts]
-initium_utils = "app.main:cli"
+app-name = "app.cli:cli"
 
 [tool.setuptools]
 packages = ["app"]
